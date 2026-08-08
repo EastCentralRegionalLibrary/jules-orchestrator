@@ -1,0 +1,9 @@
+{
+  "name": "jules-orchestrator",
+  "version": "1.0.0",
+  "description": "Delegate self-contained coding work to Google Jules so Claude Code's budget goes to planning, judgment, and review.",
+  "author": {
+    "name": "East Central Regional Library",
+    "url": "https://github.com/EastCentralRegionalLibrary"
+  }
+}

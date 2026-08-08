@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Wrapper so JULES_API_KEY never appears in argv, ps output, or shell history.
+set -euo pipefail
+KEYFILE="${HOME}/.claude/jules-api-key"
+if [ -z "${JULES_API_KEY:-}" ]; then
+  [ -r "$KEYFILE" ] || { echo "jules: no key in JULES_API_KEY and none at $KEYFILE" >&2; exit 1; }
+  JULES_API_KEY="$(cat "$KEYFILE")"
+fi
+export JULES_API_KEY
+
+: "${CLAUDE_PLUGIN_ROOT:?jules: CLAUDE_PLUGIN_ROOT unset - run via the installed plugin, or set it to the repo root}"
+exec python3 "${CLAUDE_PLUGIN_ROOT}/skills/jules-orchestrator/scripts/jules.py" "$@"

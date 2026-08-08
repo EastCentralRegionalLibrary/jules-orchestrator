@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "jules-orchestrator",
+  "description": "Delegate coding work to Google Jules, an asynchronous agent that runs tasks in its own cloud VM and opens pull requests.",
+  "owner": {
+    "name": "East Central Regional Library",
+    "url": "https://github.com/EastCentralRegionalLibrary"
+  },
+  "plugins": [
+    {
+      "name": "jules-orchestrator",
+      "description": "Queue, dispatch, monitor and harvest asynchronous Jules coding sessions.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

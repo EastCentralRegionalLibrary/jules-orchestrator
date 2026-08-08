@@ -1,0 +1,7 @@
+# Never commit API credentials
+jules-api-key
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
